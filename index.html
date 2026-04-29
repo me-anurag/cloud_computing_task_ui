@@ -614,7 +614,7 @@
       formData.append('image', file);
       progressBar.style.width = '75%';
 
-      const res  = await fetch('http://16.171.250.14/upload', { method: 'POST', body: formData });
+      const res  = await fetch('/api/upload', { method: 'POST', body: formData });
       const data = await res.json();
 
       progressBar.style.width = '100%';
